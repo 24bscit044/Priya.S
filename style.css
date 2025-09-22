@@ -1,0 +1,85 @@
+/* General Page Style */
+body {
+  font-family: Arial, sans-serif, Helvetica, sans-serif; /* Added fallback fonts */
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.6; /* For better readability */
+}
+
+/* Header */
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 5px 0;
+}
+
+/* Sections */
+section {
+  padding: 20px;
+  margin: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Titles */
+h2 {
+  color: #4CAF50;
+  margin-bottom: 10px;
+}
+
+/* Skills & Projects List */
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* List Item Hover Effect */
+ul li {
+  transition: color 0.3s, font-weight 0.3s;
+}
+
+ul li:hover {
+  color: #4169E1; /* Royal Blue for hover */
+  font-weight: bold;
+}
+
+/* Contact Section */
+section p {
+  margin: 5px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #222;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Responsive Design (Optional) */
+@media (max-width: 768px) {
+  header {
+    padding: 15px;
+  }
+
+  section {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+}
